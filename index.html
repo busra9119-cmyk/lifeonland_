@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Life on Land</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Ruffle -->
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background-color: #f8f8f8;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #game-container {
+      width: 100%;
+      max-width: 800px;
+      aspect-ratio: 4 / 3; /* keeps correct proportions */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      background-color: #000;
+    }
+
+    #game-container embed {
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="game-container">
+    <embed src="lifeonland.swf">
+  </div>
+</body>
+</html>
